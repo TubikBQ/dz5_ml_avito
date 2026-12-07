@@ -1,0 +1,28 @@
+{
+  "model": "bert4rec",
+  "seed": null,
+  "python": "3.12.3",
+  "torch": "2.7.1+cpu",
+  "device": "cpu",
+  "threads": 2,
+  "setup_seconds": 0.02220652500000142,
+  "evaluation_seconds": {
+    "val": 1.1425617109998711
+  },
+  "metrics": {
+    "val": {
+      "Recall@5": 0.05408271474019088,
+      "NDCG@5": 0.03405180325172415,
+      "Recall@10": 0.0975609756097561,
+      "NDCG@10": 0.04805147415709875
+    }
+  },
+  "queries": {
+    "val": 943
+  },
+  "input_sha256": {
+    "catalog.json": "1643bca5b6277e822100ddbf9950e69ca393559d72888119105a20f398e784ac",
+    "train.json": "f6afd71ddceb8df178593db6182aa70cbf93590b784a7e2e986e87cb15594438",
+    "val.json": "38539b7f19804b44e9b126a1f8426fd64cbfe4641fb23dc868870ae51e0ceb3d"
+  }
+}

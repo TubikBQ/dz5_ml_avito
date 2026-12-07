@@ -1,0 +1,53 @@
+{
+  "criterion": "max validation NDCG@10; then Recall@10; then smaller beam",
+  "seed": 42,
+  "epochs": 8,
+  "config": {
+    "levels": 3,
+    "entries": 16,
+    "latent_dim": 32,
+    "tokenizer_warmup_epochs": 30,
+    "tokenizer_epochs": 80,
+    "tokenizer_lr": 0.001,
+    "hidden": 64,
+    "heads": 4,
+    "encoder_layers": 2,
+    "decoder_layers": 1,
+    "feedforward": 128,
+    "dropout": 0.1,
+    "max_history": 50,
+    "batch_size": 256,
+    "learning_rate": 0.001,
+    "weight_decay": 0.01,
+    "beam_size": 10,
+    "threads": 2
+  },
+  "validation_metrics": {
+    "Recall@5": 0.03817603393425239,
+    "NDCG@5": 0.022381757169444575,
+    "Recall@10": 0.06468716861081654,
+    "NDCG@10": 0.03082787067197211
+  },
+  "checkpoint_sha256": "e8b17ad08db2017f9e7a4e74d0e2842ae5176bf879bf3bdecfe02558428da68d",
+  "selected_checkpoint_sha256": "97e41dffdb12c24ec0867f27e994f76aba5b5ba72de3573f0761d282dc45f197",
+  "candidates": [
+    {
+      "beam_size": 10,
+      "metrics": {
+        "Recall@5": 0.03817603393425239,
+        "NDCG@5": 0.022381757169444575,
+        "Recall@10": 0.06468716861081654,
+        "NDCG@10": 0.03082787067197211
+      }
+    },
+    {
+      "beam_size": 50,
+      "metrics": {
+        "Recall@5": 0.036055143160127257,
+        "NDCG@5": 0.020918684872628157,
+        "Recall@10": 0.06256627783669141,
+        "NDCG@10": 0.02931775582130337
+      }
+    }
+  ]
+}
